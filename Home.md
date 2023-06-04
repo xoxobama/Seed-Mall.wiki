@@ -6,4 +6,4 @@ SEED MALL은 환경이 맞지않아 금방 시들거나 키우기 까다로운 �
 싹이 트는 순간(10%)부터 배송이 가능하도록 하는 시스템입니다.
 ##
 ### ✅ 사용 기술 및 개발 환경<br>
-      #JS #JAVA #CSS #SPRING #Oracle #MyBatis #JSP #CSS #Git<br>
+      JS, JAVA, CSS, SPRING, Oracle, MyBatis, JSP, Git
