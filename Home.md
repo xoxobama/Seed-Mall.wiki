@@ -1,5 +1,4 @@
 ![Screenshot 2023-06-04 at 17 18 32](https://github.com/xoxobama/Seed-Mall/assets/116619068/b740aa57-8307-44af-abc6-608a465ad667)<br>
-<br>
 ### 프로젝트 SEED MALL 
 SEED MALL은 환경이 맞지않아 금방 시들거나 키우기 까다로운 식물을 서포트해주는 반려식물 웹 쇼핑몰 프로젝트
 일반 식물 쇼핑몰과는 달리 성체(식물)이 아닌 새싹부터 식물의 성장을 경험하게 해준다는 취지를 가지고 제작하여,
