@@ -5,4 +5,10 @@ SEED MALL은 환경이 맞지않아 금방 시들거나 키우기 까다로운 �
 식물을 주문할 때 '키워주세요'라는 옵션을 선택할 시 마이페이지에서 식물의 성정 과정을 주기적으로 업데이트해주며<br>
 싹이 트는 순간(10%)부터 배송이 가능하도록 하는 시스템입니다.
 
-+ ✅ 사용 기술 및 개발 환경
+<details>
+<div markdown="1">
+
+- [✅ 사용 기술 및 개발 환경](https://github.com/f-lab-edu/sns-itda/wiki#-%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0-%EB%B0%8F-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
+
+</div>
+</details>
