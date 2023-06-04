@@ -2,5 +2,4 @@
 <hr>
 
 ### ✅ SEED MALL의 ERD
-   Used RDBMS<br>
-- Oracle
+  + Used RDBMS - Oracle
